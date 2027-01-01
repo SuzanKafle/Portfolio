@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pablo — Portfolio</title>
+  <meta name="description" content="Selected projects, an introduction and contact details.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<div class="site">
+  <a class="skip" href="#work">Skip introduction</a>
+
+  <header class="topbar">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home" aria-label="Pablo home"><span class="signature">Pablo</span></a>
+      <nav id="main-nav" aria-label="Site">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <button type="button" class="icon mode" aria-label="Switch to dark mode" title="Dark mode"><span class="moon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></span><span class="sun"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg></span></button>
+        <button type="button" class="icon hamburger" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span class="open-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></svg></span><span class="close-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" data-section class="hero">
+      <div class="landscape"><img src="images/horizon.webp" alt="" fetchpriority="high"></div>
+      <svg aria-hidden="true" viewBox="0 0 210 96" class="birds">
+    <defs><path id="gull" d="M0 0C4 0 7 .4 10 3.3 12 .9 17 .1 21 .7 16.3 1.3 13 2.4 10.6 5.5L9.5 5.6C6.6 2.5 5 2 0 0Z"/></defs>
+    <use href="#gull" transform="translate(20 63) rotate(-14) scale(.62)"/>
+    <use href="#gull" transform="translate(50 46) rotate(-6) scale(.78)"/>
+    <use href="#gull" transform="translate(65 62) rotate(9) scale(.51)"/>
+    <use href="#gull" transform="translate(108 27) rotate(-8) scale(1.07)"/>
+    <use href="#gull" transform="translate(139 43) rotate(17) scale(.65)"/>
+    <use href="#gull" transform="translate(173 15) rotate(6) scale(.76)"/>
+  </svg>
+      <div class="intro wrap">
+        <div class="status"><span></span>Available for work</div>
+        <h1>Hi, I’m Pablo<span class="accent">.</span></h1>
+        <p>A creative developer and designer building thoughtful digital experiences.</p>
+        <div class="ctas">
+          <a href="#work" class="btn primary"><svg width="17" height="17" viewBox="0 0 17 17" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6" height="6" rx="1.25"/><rect x="1" y="10" width="6" height="6" rx="1.25"/><rect x="10" y="1" width="6" height="6" rx="1.25"/><rect x="10" y="10" width="6" height="6" rx="1.25"/></svg>View work</a>
+          <a href="#contact" class="btn outline"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></svg>Get in touch</a>
+        </div>
+      </div>
+      <div class="wrap hero-meta">
+        <a class="scroll" href="#work"><span class="mouse"></span>Scroll to explore</a>
+        <div class="geo"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></svg>Kathmandu, Nepal</span><time data-zone="Asia/Kathmandu"></time></div>
+      </div>
+    </section>
+
+    <section id="work" class="wrap work" data-section>
+      <div class="section-head">
+        <h2>Selected work</h2>
+        <div class="views" role="group" aria-label="Project layout">
+          <button type="button" class="icon" data-view="grid" aria-label="Grid view" title="Grid view" aria-pressed="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1" /> <rect width="7" height="7" x="14" y="3" rx="1" /> <rect width="7" height="7" x="14" y="14" rx="1" /> <rect width="7" height="7" x="3" y="14" rx="1" /></svg></button>
+          <button type="button" class="icon" data-view="rows" aria-label="List view" title="List view" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h.01" /> <path d="M3 12h.01" /> <path d="M3 19h.01" /> <path d="M8 5h13" /> <path d="M8 12h13" /> <path d="M8 19h13" /></svg></button>
+        </div>
+      </div>
+      <div class="projects grid">
+        <!-- Project: Echo Audio (delete data-url value or add a link) -->
+        <button type="button" class="project" data-url="">
+          <span class="cover"><img loading="lazy" src="images/work-0.webp" alt=""><span class="look">View project</span></span>
+          <span class="project-info">
+            <span class="project-title"><span class="name">Echo Audio</span><span class="sample">Sample</span></span>
+            <span class="category">Web design &amp; development</span>
+          </span>
+          <span class="year">2026</span>
+          <template>A storefront concept for a single pair of headphones. The orange backdrop puts the shape of the ear cups and the texture of the cushions in focus.
+
+The product page follows the questions a listener might ask, moving from fit and finish to sound, controls and battery life.</template>
+        </button>
+        <!-- Project: Forma (delete data-url value or add a link) -->
+        <button type="button" class="project" data-url="">
+          <span class="cover"><img loading="lazy" src="images/work-1.webp" alt=""><span class="look">View project</span></span>
+          <span class="project-info">
+            <span class="project-title"><span class="name">Forma</span><span class="sample">Sample</span></span>
+            <span class="category">Brand identity &amp; packaging</span>
+          </span>
+          <span class="year">2026</span>
+          <template>A visual identity for a collection of everyday skincare essentials. A shared type scale and a muted olive palette carry across the range, from the smallest travel bottle to the outer carton.
+
+The product name and scent sit in the same position on every label, making the bottles easy to tell apart on a crowded shelf.</template>
+        </button>
+        <!-- Project: Tide Finance (delete data-url value or add a link) -->
+        <button type="button" class="project" data-url="">
+          <span class="cover"><img loading="lazy" src="images/work-2.webp" alt=""><span class="look">View project</span></span>
+          <span class="project-info">
+            <span class="project-title"><span class="name">Tide Finance</span><span class="sample">Sample</span></span>
+            <span class="category">Mobile app design</span>
+          </span>
+          <span class="year">2025</span>
+          <template>A mobile banking concept focused on the first few seconds after opening the app. The balance, recent changes and everyday actions share a single screen.
+
+A blue line chart shows how the balance has changed over time. Tapping a point reveals the transactions for that day.</template>
+        </button>
+        <!-- Project: Arc Studio (delete data-url value or add a link) -->
+        <button type="button" class="project" data-url="">
+          <span class="cover"><img loading="lazy" src="images/work-3.webp" alt=""><span class="look">View project</span></span>
+          <span class="project-info">
+            <span class="project-title"><span class="name">Arc Studio</span><span class="sample">Sample</span></span>
+            <span class="category">Art direction &amp; web design</span>
+          </span>
+          <span class="year">2025</span>
+          <template>An architecture portfolio built around the studio’s use of natural light. Wide photographs establish the scale of each space, followed by smaller studies of materials and details.
+
+A compact project index lets visitors switch between buildings while keeping the photography in view.</template>
+        </button>
+      </div>
+    </section>
+
+    <section id="about" data-section class="wrap about">
+      <div class="bio">
+        <h2>About me</h2>
+        <p>I like the part of a project where a rough sketch becomes something you can actually use. I work across design and development, from the first wireframe to the final interaction.
+
+Away from the screen, you’ll usually find me exploring a new trail with my camera.</p>
+        <ul>
+          <li>Interface design</li>
+          <li>Creative development</li>
+          <li>Prototyping</li>
+          <li>Art direction</li>
+        </ul>
+        <!-- Résumé: remove "hidden" and set the link -->
+        <a class="btn primary" href="#" target="_blank" rel="noreferrer" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg>View résumé</a>
+      </div>
+      <img loading="lazy" src="images/studio.webp" alt="A creative workspace overlooking the hills">
+    </section>
+
+    <section id="contact" data-section class="contact">
+      <div class="wrap">
+        <h2>Let’s work together.</h2>
+        <div class="reach">
+          <!-- Replace you@example.com (both places) with your real email -->
+          <div class="email"><a href="mailto:you@example.com">you@example.com</a><button type="button" class="icon" title="Copy email" aria-label="Copy email"><span class="copy-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg></span><span class="check-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span></button></div>
+          <!-- Social links go here, e.g. <a href="https://github.com/you" target="_blank" rel="noreferrer">GitHub</a> -->
+          <div class="socials"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner">
+    <a href="#home" aria-label="Home"><span class="signature">Pablo</span></a>
+    <span>© <span id="year">2027</span> Pablo</span>
+    <a href="#home">Back to top</a>
+  </div></footer>
+
+  <dialog class="project-modal">
+    <button type="button" class="icon close-project" aria-label="Close project"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></button>
+    <div class="detail-scroll">
+      <div class="detail-pic"><img alt=""></div>
+      <div class="description">
+        <div class="details-meta"></div>
+        <h2></h2>
+        <p></p>
+        <div class="modal-links">
+          <a class="btn primary visit" target="_blank" rel="noreferrer" hidden>Visit project</a>
+          <button type="button" class="btn outline next">Next project</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div role="status" class="toast" hidden></div>
+</div>
+</body>
+</html>
